@@ -15,13 +15,12 @@ public class Blackdorito extends TeamRobot {
         setColors(Color.BLACK, Color.BLACK, Color.BLACK);
 
 
-        setTurnRadarRight(Double.POSITIVE_INFINITY);
+
         setAdjustGunForRobotTurn(true);
         setAdjustRadarForGunTurn(true);
         setAdjustRadarForRobotTurn(true);
 
         //rörelse//
-        setAhead(100);
 
         boolean movingForward = true;
 
