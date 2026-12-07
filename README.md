@@ -5,7 +5,7 @@ Gruppmeddelemar & robotar <br>
 Alex = PewPew <br>
 Gökhan = Blackdorito <br>
 Markus = Stich <br>
-Jim =
+Jim = jim <br>
 
 
 Strategi
