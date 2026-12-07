@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="552c21f7-384d-449a-a555-41053883e3a1" name="Changes" comment="Robot">
+      <change beforePath="$PROJECT_DIR$/src/grupp7/Stitch.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Grupp7/Stitch.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.219347213229731" />
+      <entry key="MS500" value="4.1129779613534785" />
+      <entry key="S2" value="6.701696001552819" />
+      <entry key="S5" value="12.988257274509472" />
+      <entry key="S10" value="22.029810869073373" />
+      <entry key="S30" value="39.478421713069885" />
+      <entry key="S60" value="54.36469161773838" />
+      <entry key="M2" value="69.88773764423271" />
+      <entry key="M5" value="89.55726776273981" />
+      <entry key="M10" value="122.21869807183073" />
+      <entry key="M15" value="151.7278838847567" />
+      <entry key="M30" value="209.63988022309798" />
+      <entry key="H1" value="268.97736156873924" />
+      <entry key="H2" value="322.79548079863747" />
+      <entry key="H4" value="363.5351521663976" />
+      <entry key="D1" value="409.8684846667823" />
+      <entry key="W1" value="419.36497030330065" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="9.434115799489926E-284" />
+      <entry key="S5" value="7.293804005769846E-114" />
+      <entry key="S10" value="4.176088054871587E-57" />
+      <entry key="S30" value="3.7791655701426924E-19" />
+      <entry key="S60" value="1.21847520972052E-9" />
+      <entry key="M2" value="6.966597529709357E-5" />
+      <entry key="M5" value="0.05080602967587725" />
+      <entry key="M10" value="0.5159127446182974" />
+      <entry key="M15" value="1.3417351508156767" />
+      <entry key="M30" value="5.310941824222348" />
+      <entry key="H1" value="14.145458184742177" />
+      <entry key="H2" value="25.604710322076162" />
+      <entry key="H4" value="35.636197817275004" />
+      <entry key="D1" value="47.939420763927096" />
+      <entry key="W1" value="50.5482913522305" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.1829114172835102" />
+      <entry key="MS500" value="4.09841514812228" />
+      <entry key="S2" value="6.695435699631247" />
+      <entry key="S5" value="12.982605580173233" />
+      <entry key="S10" value="22.024224556294428" />
+      <entry key="S30" value="39.47440773483031" />
+      <entry key="S60" value="54.36166473123549" />
+      <entry key="M2" value="69.88575741924946" />
+      <entry key="M5" value="89.60609288049162" />
+      <entry key="M10" value="122.72974027877338" />
+      <entry key="M15" value="153.06256402475523" />
+      <entry key="M30" value="214.93981259040962" />
+      <entry key="H1" value="283.1095411699524" />
+      <entry key="H2" value="348.38859571386314" />
+      <entry key="H4" value="399.16341576459035" />
+      <entry key="D1" value="457.8061531702159" />
+      <entry key="W1" value="469.9129984404768" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="QODANA_PROBLEMS_VIEW_TAB" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3MH2EJkbC5FoYk6ejWse3dowo79" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Java/First exe/Group 7",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Java/First exe/Group 7/src/Main.java",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "project.propCompiler"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="552c21f7-384d-449a-a555-41053883e3a1" name="Changes" comment="" />
+      <created>1794993060445</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794993060445</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Robot">
+      <option name="closed" value="true" />
+      <created>1796646440782</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796646440782</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Robot" />
+    <option name="LAST_COMMIT_MESSAGE" value="Robot" />
+  </component>
+</project>
