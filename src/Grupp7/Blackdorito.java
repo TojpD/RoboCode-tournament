@@ -21,7 +21,6 @@ public class Blackdorito extends TeamRobot {
         setAdjustRadarForRobotTurn(true);
 
         //rörelse//
-        setAhead(100);
 
         boolean movingForward = true;
 
