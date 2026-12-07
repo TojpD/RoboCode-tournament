@@ -1,4 +1,4 @@
-package Rob;
+package Grupp7;
 
 import robocode.HitByBulletEvent;
 import robocode.HitWallEvent;
