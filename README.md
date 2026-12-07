@@ -1,2 +1,0 @@
-# RoboCode-tournament
-RoboCode tournament
