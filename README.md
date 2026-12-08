@@ -8,6 +8,7 @@ Markus = Stitch <br>
 Jim = jim, med EnemyInfo.java som sparar information <br>
 
 
-Strategi
+Strategi <br>
+Alex - Låser sig på ett mål och börjar sedan ramma och skjuta tills målet är dött. <br>
 
 
